@@ -1,0 +1,21 @@
+{
+  "name": "afri-torrent",
+  "version": "1.0.0",
+  "description": "A bittorrent client for education purposes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devGeorgeOwi/afri-torrent.git"
+  },
+  "keywords": [],
+  "author": "George Owoicho",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/devGeorgeOwi/afri-torrent/issues"
+  },
+  "homepage": "https://github.com/devGeorgeOwi/afri-torrent#readme"
+}
